@@ -1,0 +1,5 @@
+a=int(input())
+b=int(input())
+print("Total bill : ",a+b)
+print("Max price : ",max(a,b))
+print("Min price : ",min(a,b))
